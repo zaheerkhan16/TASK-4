@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Zaheer Khan | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <div class="container">
+      <img src="zaheer.jpg" alt="Zaheer Khan" class="profile-pic" />
+      <h1>Zaheer Khan</h1>
+      <p>Web Developer | AI Enthusiast | Lifelong Learner</p>
+      <a href="#projects" class="btn">View Projects</a>
+    </div>
+  </header>
+
+  <section class="section" id="about">
+    <h2>About Me</h2>
+    <p>I am a dedicated web developer with a passion for crafting responsive websites and exploring artificial intelligence. I enjoy transforming ideas into intuitive digital experiences.</p>
+  </section>
+
+  <section class="section" id="education">
+    <h2>Education</h2>
+    <ul>
+      <li><strong>B.Tech in Computer Science</strong> – XYZ University, 2021–2025</li>
+      <li>High School – ABC Junior College, 2019–2021</li>
+    </ul>
+  </section>
+
+  <section class="section" id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>React</span>
+      <span>Python</span>
+      <span>Flask</span>
+      <span>Git & GitHub</span>
+      <span>Figma</span>
+    </div>
+  </section>
+
+  <section class="section" id="certifications">
+    <h2>Certifications</h2>
+    <ul>
+      <li>Certified Front-End Developer – FreeCodeCamp</li>
+      <li>Python for Everybody – Coursera (University of Michigan)</li>
+      <li>Web Development Internship – Prodigy InfoTech</li>
+    </ul>
+  </section>
+
+  <section class="section" id="projects">
+    <h2>Projects</h2>
+    <ul>
+      <li><strong>Personal Portfolio Website</strong> – A responsive site to showcase skills and projects.</li>
+      <li><strong>Tic-Tac-Toe Game</strong> – JavaScript-based 2-player game with win detection.</li>
+      <li><strong>Stopwatch Web App</strong> – Start, stop, reset, and lap recording functionality.</li>
+      <li><strong>AI Fitness Tracker</strong> – Human activity recognition using ML & Flask.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2025 Zaheer Khan | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
